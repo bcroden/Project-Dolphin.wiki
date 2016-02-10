@@ -1,13 +1,13 @@
--Enter Classes
--Enter Homeworks / Quizzes / Tests in each class
--Different Homeworks Scales
-  -85% A’s Etc...
-  -Points
-  -Percentages
-  -Extra Credit
--Grades needed for A, B, C etc
--Grade Forcasting…
--GPA Target…
--Upcoming Stuff with due dates / calendar?
-  -Possible Push Notifications...
--Hours needed Approximation / Magic.
+- Enter Classes
+- Enter Homeworks / Quizzes / Tests in each class
+- Different Homeworks Scales
+  - 85% A’s Etc...
+  - Points
+  - Percentages
+  - Extra Credit
+- Grades needed for A, B, C etc
+- Grade Forcasting…
+- GPA Target…
+- Upcoming Stuff with due dates / calendar?
+  - Possible Push Notifications...
+- Hours needed Approximation / Magic.
