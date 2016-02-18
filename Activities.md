@@ -1,5 +1,5 @@
 #Activities
-[Home Screen](#home_screen)
+[Home Screen](#home-screen)
 
 | Class | Category | Assignment |
 |---|---|---|
